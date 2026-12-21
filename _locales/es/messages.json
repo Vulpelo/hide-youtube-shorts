@@ -1,0 +1,38 @@
+{
+    "extensionName": {"message": "Ocultar Shorts para Youtube™"},
+    "extensionDescription": {"message": "Oculta los Shorts de YouTube™ de la página de inicio, las suscripciones y los resultados de búsqueda."},
+
+    "cfg_hide_videos": {"message": "Ocultar videos de Shorts"},
+    "cfg_hide_tab": {"message": "Ocultar la pestaña de Shorts"},
+    "cfg_hide_notifications": {"message": "Ocultar notificaciones de Shorts"},
+    "setting_text": {"message": "Opciones"},
+    "more_dropdown_text": {"message": "Más"},
+    "setting_experimental_text": {"message": "Experimental"},
+    "settings_hiding_on_text": {"message": "Ocultar en"},
+    "settings_performance_text": {"message": "Rendimiento"},
+
+    "cfg_hide_videos_home": {"message": "Página de inicio"},
+    "cfg_hide_videos_subscription": {"message": "Página de suscripciones"},
+    "cfg_hide_videos_search": {"message": "Página de búsqueda"},
+    "cfg_hide_videos_channel": {"message": "Página de inicio del canal"},
+
+    "cfg_hide_shorts_timeout": {"message": "Tiempo de espera antes de volver a comprobar los videos (ms)"},
+    "cfg_hide_shorts_timeout_tooltip": {"message": "No permite comprobar los Shorts con más frecuencia que el tiempo indicado. Un tiempo de espera mayor reduce la carga de la página, pero puede que los Shorts no se oculten de inmediato."},
+
+    "cfg_subscription_shelf_close_button": {"message": "Botón para cerrar la sección de Shorts"},
+    "cfg_subscription_shelf_close_button_tooltip": {"message": "Añade un botón para cerrar la sección de Shorts en la página de suscripciones"},
+
+    "cfg_hide_short_videos": {"message": "Ocultar videos más cortos que (s)"},
+    "cfg_hide_short_videos_tooltip": {"message": "Oculta los videos que duran menos del tiempo indicado, en segundos."},
+
+    "cfg_hide_live_videos": {"message": "Ocultar videos en directo"},
+    "cfg_hide_upcoming_videos": {"message": "Ocultar videos «Próximamente»"},
+    "cfg_shorts_in_original_video_player": {"message": "Redirigir al reproductor de video original"},
+    "cfg_hide_posts": {"message": "Ocultar publicaciones"},
+    "cfg_hide_playables": {"message": "Ocultar la sección de Playables"},
+
+    "cfg_custom_elements_to_hide_tooltip_text": {"message": "Oculta los elementos que coincidan con el «selector» introducido. Más información en el archivo Readme.md del proyecto."},
+    "cfg_custom_elements_to_hide_text": {"message": "Elementos personalizados que ocultar"},
+    "cfg_active_text": {"message": "Activo"},
+    "cfg_query_selector_textbox_text": {"message": "Selector"}
+}
