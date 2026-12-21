@@ -1,0 +1,38 @@
+{
+    "extensionName": {"message": "إخفاء Shorts في يوتيوب™"},
+    "extensionDescription": {"message": "يخفي مقاطع Shorts في يوتيوب™ من الصفحة الرئيسية وصفحة الاشتراكات ونتائج البحث."},
+
+    "cfg_hide_videos": {"message": "إخفاء مقاطع Shorts"},
+    "cfg_hide_tab": {"message": "إخفاء تبويب Shorts"},
+    "cfg_hide_notifications": {"message": "إخفاء إشعارات Shorts"},
+    "setting_text": {"message": "الخيارات"},
+    "more_dropdown_text": {"message": "المزيد"},
+    "setting_experimental_text": {"message": "تجريبي"},
+    "settings_hiding_on_text": {"message": "الإخفاء في"},
+    "settings_performance_text": {"message": "الأداء"},
+
+    "cfg_hide_videos_home": {"message": "الصفحة الرئيسية"},
+    "cfg_hide_videos_subscription": {"message": "صفحة الاشتراكات"},
+    "cfg_hide_videos_search": {"message": "صفحة البحث"},
+    "cfg_hide_videos_channel": {"message": "الصفحة الرئيسية للقناة"},
+
+    "cfg_hide_shorts_timeout": {"message": "المهلة قبل إعادة فحص المقاطع (بالمللي ثانية)"},
+    "cfg_hide_shorts_timeout_tooltip": {"message": "لا يسمح بفحص مقاطع Shorts بوتيرة أعلى من المدة المحددة. تقلل المهلة الأطول من عبء تحميل الصفحة، لكن قد لا تُخفى مقاطع Shorts فورًا."},
+
+    "cfg_subscription_shelf_close_button": {"message": "زر إغلاق قسم Shorts"},
+    "cfg_subscription_shelf_close_button_tooltip": {"message": "يضيف زر إغلاق إلى قسم Shorts في صفحة الاشتراكات"},
+
+    "cfg_hide_short_videos": {"message": "إخفاء المقاطع الأقصر من (ثانية)"},
+    "cfg_hide_short_videos_tooltip": {"message": "يخفي المقاطع التي تقل مدتها عن المدة المحددة بالثواني."},
+
+    "cfg_hide_live_videos": {"message": "إخفاء البث المباشر"},
+    "cfg_hide_upcoming_videos": {"message": "إخفاء مقاطع «قريبًا»"},
+    "cfg_shorts_in_original_video_player": {"message": "إعادة التوجيه إلى مشغّل الفيديو الأصلي"},
+    "cfg_hide_posts": {"message": "إخفاء المنشورات"},
+    "cfg_hide_playables": {"message": "إخفاء قسم الألعاب (Playables)"},
+
+    "cfg_custom_elements_to_hide_tooltip_text": {"message": "يخفي العناصر المطابقة لـ «المحدِّد» المُدخل. مزيد من المعلومات في ملف Readme.md الخاص بالمشروع."},
+    "cfg_custom_elements_to_hide_text": {"message": "عناصر مخصصة للإخفاء"},
+    "cfg_active_text": {"message": "نشط"},
+    "cfg_query_selector_textbox_text": {"message": "المحدِّد"}
+}
